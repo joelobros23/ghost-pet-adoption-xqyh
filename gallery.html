@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spectral Companions | Manifestation Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .ghost-fade { transition: filter 0.5s ease; }
+        .ghost-fade:hover { filter: drop-shadow(0 0 15px rgba(165, 180, 252, 0.6)); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 min-h-screen flex flex-col font-serif">
+    <nav class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-indigo-900/40">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-light tracking-widest text-indigo-300">AETHERIA</a>
+            <ul class="flex space-x-10 text-sm uppercase tracking-widest">
+                <li><a href="index.html" class="hover:text-indigo-400 transition">Sanctuary</a></li>
+                <li><a href="gallery.html" class="text-indigo-400 border-b border-indigo-400 pb-1">Gallery</a></li>
+                <li><a href="care-guide.html" class="hover:text-indigo-400 transition">Care Guide</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-6 py-16">
+        <header class="text-center mb-20">
+            <h1 class="text-5xl font-extralight mb-6 text-indigo-50">The Spectral Directory</h1>
+            <div class="w-24 h-px bg-indigo-500/50 mx-auto mb-6"></div>
+            <p class="text-slate-400 max-w-2xl mx-auto leading-relaxed">Browse our currently manifesting companions. Each entity has been ethically tethered and is ready for a quiet, empathetic home.</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Entity 1 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/35496040/pexels-photo-35496040.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">The Whispering Willow</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Appears as soft condensation on glass.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Serene</div>
+            </div>
+
+            <!-- Entity 2 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/34994268/pexels-photo-34994268.png?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Lunar Fox</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Leaves glowing pawprints in the dust.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Playful</div>
+            </div>
+
+            <!-- Entity 3 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/33679779/pexels-photo-33679779.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Blue Echo</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Vibrates slightly when music is played.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Musical</div>
+            </div>
+
+            <!-- Entity 4 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/28257298/pexels-photo-28257298.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Abyssal Hound</h3>
+                <p class="text-slate-500 text-xs italic mb-4">A shadow that guards the basement door.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Protective</div>
+            </div>
+
+            <!-- Entity 5 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/36741530/pexels-photo-36741530.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Glimmer Moth</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Feeds on the warmth of candle flames.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Timid</div>
+            </div>
+
+            <!-- Entity 6 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/34926159/pexels-photo-34926159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Misty Serpent</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Coils around drafty window frames.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Observant</div>
+            </div>
+
+            <!-- Entity 7 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/30904588/pexels-photo-30904588.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">The Attic Echo</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Communicates through rhythmic tapping.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Persistent</div>
+            </div>
+
+            <!-- Entity 8 -->
+            <div class="group relative bg-slate-900/50 border border-slate-800 p-4 transition-all duration-700 hover:bg-slate-900">
+                <div class="aspect-[3/4] overflow-hidden mb-6">
+                    <img src="https://images.pexels.com/photos/15020537/pexels-photo-15020537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spectral Presence" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000">
+                </div>
+                <h3 class="text-indigo-200 text-lg tracking-wide mb-2">Starlight Owl</h3>
+                <p class="text-slate-500 text-xs italic mb-4">Only visible when eyes are half-closed.</p>
+                <div class="text-[10px] uppercase tracking-tighter text-indigo-400/70">Temperament: Stoic</div>
+            </div>
+        </div>
+
+        <section class="mt-24 bg-indigo-950/20 border border-indigo-900/30 p-12 text-center rounded-lg">
+            <h2 class="text-3xl font-light mb-4">Don't see a familiar frequency?</h2>
+            <p class="text-slate-400 mb-8 italic">Manifestations occur randomly. Check back during the next new moon.</p>
+            <button class="px-8 py-3 border border-indigo-500 text-indigo-300 hover:bg-indigo-500 hover:text-white transition-all tracking-widest text-sm uppercase">Join Waiting List</button>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-900 py-12 mt-20">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center opacity-50 text-xs tracking-widest">
+            <p>&copy; 2024 AETHERIA SPECTRAL SANCTUARY</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-indigo-400">MANIFESTATION TERMS</a>
+                <a href="#" class="hover:text-indigo-400">OUIJA CONTACT</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
